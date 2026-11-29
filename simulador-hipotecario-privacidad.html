@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aviso de Privacidad - Simulador Crédito Hipotecario para México</title>
+    <style>
+        :root {
+            --bg: #090d16;
+            --surface: #131c2e;
+            --border: #2e3d59;
+            --primary: #38bdf8;
+            --accent: #34d399;
+            --text: #f8fafc;
+            --muted: #cbd5e1;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            padding: 24px 16px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 32px 28px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+        }
+        .header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 20px;
+            margin-bottom: 24px;
+        }
+        .icon { font-size: 2.2rem; }
+        h1 { font-size: 1.45rem; color: #fff; }
+        .date { font-size: 0.82rem; color: var(--primary); margin-top: 4px; }
+        h2 { font-size: 1.1rem; color: var(--primary); margin: 24px 0 10px; }
+        p { color: var(--muted); font-size: 0.92rem; margin-bottom: 14px; }
+        ul { margin-left: 20px; margin-bottom: 16px; color: var(--muted); font-size: 0.92rem; }
+        li { margin-bottom: 6px; }
+        .badge {
+            display: inline-block;
+            background: rgba(52, 211, 153, 0.15);
+            color: var(--accent);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.78rem;
+            font-weight: 600;
+            border: 1px solid rgba(52, 211, 153, 0.3);
+            margin-bottom: 12px;
+        }
+        .footer {
+            border-top: 1px solid var(--border);
+            margin-top: 32px;
+            padding-top: 20px;
+            text-align: center;
+            font-size: 0.8rem;
+            color: #64748b;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="icon">🏠</div>
+            <div>
+                <h1>Aviso y Política de Privacidad</h1>
+                <div class="date">Simulador Crédito Hipotecario para México v1.0.5 • Actualizado: Noviembre 2026</div>
+            </div>
+        </div>
+
+        <span class="badge">✓ Privacidad Garantizada: Sin Recopilación de Datos Personales Ni Rastreadores</span>
+
+        <h2>1. Identidad y Compromiso con tu Privacidad</h2>
+        <p>El <strong>Simulador Crédito Hipotecario para México</strong> (en adelante, la "Aplicación") es una herramienta financiera gratuita, educativa e informativa desarrollada por <strong>Héctor Manuel Baizabal Garrido (HECBAI)</strong>, diseñada para calcular proyecciones de créditos hipotecarios, costos anuales totales (CAT) y comparativas de plusvalía e inversión en los Estados Unidos Mexicanos.</p>
+        <p>Tu privacidad es nuestra máxima prioridad. La Aplicación ha sido concebida bajo el principio de <em>Privacidad por Diseño</em> (Privacy by Design).</p>
+
+        <h2>2. Información que NO recopilamos</h2>
+        <p>La Aplicación <strong>NO solicita, no almacena, no procesa ni transmite a ningún servidor externo ningún tipo de dato personal identificable</strong>. En específico:</p>
+        <ul>
+            <li>No solicitamos tu nombre, correo electrónico, teléfono, CURP, RFC o dirección.</li>
+            <li>No solicitamos cuentas bancarias, números de tarjeta de crédito ni información financiera real privada.</li>
+            <li>No tenemos acceso a tus contactos, cámara, micrófono, ubicación GPS ni galería privada de tu dispositivo.</li>
+            <li>No requerimos la creación de cuentas de usuario ni contraseñas.</li>
+        </ul>
+
+        <h2>3. Cálculos, Exportación y Almacenamiento Local (100% en tu Dispositivo)</h2>
+        <p>Todas las operaciones matemáticas, tablas de amortización y cálculos de CAT se realizan <strong>estrictamente de forma local</strong> dentro del procesador de tu teléfono o navegador web. Los montos de enganche, plazo o ingresos que ingreses para simular tu crédito nunca salen de tu dispositivo y se borran al cerrar la aplicación o recargar la página.</p>
+        <p>Cuando el usuario decide exportar un reporte en formato PDF o CSV, dicho archivo se genera en la memoria temporal de caché de la aplicación en el dispositivo y se transfiere al diálogo nativo de compartir del sistema operativo (Android Share), sin enviar datos a servidores externos.</p>
+        <p>La Aplicación únicamente utiliza la memoria local técnica del dispositivo (<em>LocalStorage / CacheStorage</em>) para:</p>
+        <ul>
+            <li>Recordar tu preferencia visual (Modo Claro o Modo Oscuro).</li>
+            <li>Almacenar en caché temporal la tasa pública oficial de CETES a 28 días para permitir el funcionamiento de la aplicación cuando no tengas conexión a internet.</li>
+        </ul>
+
+        <h2>4. Fuentes Públicas de Información Económica y Uso de Red</h2>
+        <p>La Aplicación integra indicadores económicos públicos de referencia (tasa de subasta CETES a 28 días del Banco de México e inflación INPC del INEGI), empaquetados localmente para garantizar el funcionamiento autónomo, inmediato y seguro de la herramienta sin conexión a internet, sin consultar servidores de terceros ni transmitir información sobre ti o tu dispositivo.</p>
+        <p>El permiso técnico de red (<em>INTERNET</em>) en el dispositivo se utiliza exclusivamente para permitir la apertura de los portales informativos externos a través del navegador web del sistema cuando el usuario pulsa un enlace voluntariamente. La aplicación no utiliza dicho permiso para transmitir datos personales ni telemetría.</p>
+
+        <h2>5. Enlaces a Sitios y Portales Externos</h2>
+        <p>La Aplicación no incorpora SDKs publicitarios de terceros ni rastreadores comerciales. Los banners y botones visibles son enlaces informativos y educativos directos a portales públicos oficiales (CONDUSEF, SHF, Infonavit, Cetesdirecto y Banco de México). Al abrir cualquiera de estos enlaces, saldrás de la Aplicación y se abrirá el navegador de tu dispositivo, donde aplicará la política de privacidad y términos de ese sitio web externo.</p>
+
+        <h2>6. Contacto</h2>
+        <p>Si tienes preguntas o comentarios acerca de este Aviso de Privacidad o del funcionamiento del simulador, puedes ponerte en contacto directamente por correo electrónico a: <strong>hecbai@gmail.com</strong>.</p>
+
+        <div class="footer">
+            © 2026 Simulador Crédito Hipotecario para México v1.0.5. Todos los derechos reservados.
+        </div>
+    </div>
+</body>
+</html>
